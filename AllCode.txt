@@ -539,9 +539,9 @@ function require_admin(): void
  * overwritten safely, this one keeps your database login.
  */
 define('DB_HOST', 'localhost');
-define('DB_NAME', 'hcp519705_resusdb');
-define('DB_USER', 'hcp519705_resus');   // ⚠ confirm from cPanel/Dash → Databases
-define('DB_PASS', 'ResusHamedMrcem26!@#');
+define('DB_NAME', 'hcp23_resusdb');
+define('DB_USER', 'hcp23_resus');   // ⚠ confirm from cPanel/Dash → Databases
+define('DB_PASS', 'abc');
 
 7. course_add.css
 ------------------
